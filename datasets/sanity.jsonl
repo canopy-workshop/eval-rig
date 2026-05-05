@@ -1,0 +1,5 @@
+{"input": "What's 2+2?", "expected": "4", "meta": {"id": "math-001", "tags": ["arithmetic"]}}
+{"input": "What is the capital of Florida?", "expected": "Tallahassee", "meta": {"id": "geo-001", "tags": ["geography"]}}
+{"input": "Which planet is known as the Red Planet?", "expected": "Mars", "meta": {"id": "sci-001", "tags": ["astronomy"]}}
+{"input": "What does HTTP stand for?", "expected": "HyperText Transfer Protocol", "meta": {"id": "tech-001", "tags": ["acronyms"]}}
+{"input": "Author of 'A Farewell to Arms'?", "expected": "Ernest Hemingway", "meta": {"id": "lit-001", "tags": ["literature"]}}

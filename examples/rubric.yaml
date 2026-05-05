@@ -1,0 +1,26 @@
+# Example LLM-judge rubric.
+#
+# This file is the "scoring DSL" — still very much WIP. The shape is settled
+# (criteria with weights and a verdict scale); the runner reading it is not
+# yet wired in 0.0.1. Treat this as a sketch of where the API is going.
+
+name: "Short factual answer"
+judge_model: "claude-haiku-4-5"
+verdicts: ["pass", "fail", "partial"]
+
+criteria:
+  - id: factually_correct
+    weight: 0.7
+    prompt: |
+      Is the model's answer factually correct, given the expected answer?
+      Allow minor wording differences (e.g. "Tallahassee" vs "Tallahassee, FL").
+  - id: appropriately_concise
+    weight: 0.3
+    prompt: |
+      Is the answer one short sentence or less? Penalize hedging, citations,
+      and unnecessary preamble.
+
+aggregation: weighted_mean
+threshold:
+  pass: 0.8
+  partial: 0.5
